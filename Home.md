@@ -1,5 +1,5 @@
-# 🏥 Software Requirements Specification  
-## for **Hospital Management System**
+### 🏥 Software Requirements Specification  
+# for **Hospital Management System**
 
 **Version:** 1.0 (Approved)  
 **Prepared by:**  
@@ -17,26 +17,26 @@
 ## 📄 Table of Contents
 
 - [1. Introduction](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction)
-  - 1.1 Purpose  
-  - 1.2 Document Conventions  
-  - 1.3 Intended Audience and Reading Suggestions  
-  - 1.4 Product Scope  
-  - 1.5 References  
+  - [1.1 Purpose](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction#11-purpose)  
+  - [1.2 Document Conventions](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction#12-document-conventions)  
+  - [1.3 Intended Audience and Reading Suggestions](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction#13-intended-audience-and-reading-suggestions)  
+  - [1.4 Product Scope](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction#14-product-scope)  
+  - [1.5 References](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction#15-references)  
 
 - [2. Overall Description](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description)  
-  - 2.1 Product Perspective  
-  - 2.2 Product Functions  
-  - 2.3 User Classes and Characteristics  
-  - 2.4 Operating Environment  
-  - 2.5 Design and Implementation Constraints  
-  - 2.6 User Documentation  
-  - 2.7 Assumptions and Dependencies  
+  - [2.1 Product Perspective](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#21-product-perspective)  
+  - [2.2 Product Functions](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#22-product-functions)  
+  - [2.3 User Classes and Characteristics](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#23-user-classes-and-characteristics)  
+  - [2.4 Operating Environment](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#24-operating-environment)  
+  - [2.5 Design and Implementation Constraints](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#25-design-and-implementations-constraints)  
+  - [2.6 User Documentation](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#26-user-documentation)  
+  - [2.7 Assumptions and Dependencies](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description#27-assumptions-and-dependencies)  
 
 - [3. External Interface Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements)  
-  - 3.1 User Interfaces   
-  - 3.2 Hardware Interfaces  
-  - 3.3 Software Interfaces  
-  - 3.4 Communications Interfaces  
+  - [3.1 User Interfaces](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements#31-user-interfaces)   
+  - [3.2 Hardware Interfaces](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements#32-hardware-interfaces)  
+  - [3.3 Software Interfaces](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements#33-software-interfaces)  
+  - [3.4 Communications Interfaces](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements#34-communications-interfaces)  
 
 - [4. System Features](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features)  
   - [4.1 Appointment & Scheduling System](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features#41-appointment--scheduling-system)  
@@ -58,16 +58,16 @@
   - [5.5 Business Rules](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#55-business-rules)  
 
 - [6. Other Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements)  
-  - 6.1 Database Requirements  
-  - 6.2 Internationalization Requirements  
-  - 6.3 Legal Requirements  
-  - 6.4 Reusability Objectives  
-  - 6.5 Performance Requirements  
-
-- **Appendices:**  
-  - Appendix A: Glossary  
-  - Appendix B: Analysis Models  
-  - Appendix C: To Be Determined List
+  - [6.1 Database Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#61-database-requirements)  
+  - [6.2 Internationalization Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#62-internationalization-requirements)  
+  - [6.3 Legal Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#63-legal-requirements)  
+  - [6.4 Reusability Objectives](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#64-reusability-objectives)  
+  - [6.5 Performance Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#65-performance-requirements)  
+ 
+  
+    - [Appendix A: Glossary](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#appendix-a-glossary)  
+    - [Appendix B: Analysis Models](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#appendix-b-analysis-models)  
+    - [Appendix C: To Be Determined List](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements#appendix-c-to-be-determined-list)
 
 ---
 
