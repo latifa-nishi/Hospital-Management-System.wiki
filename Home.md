@@ -50,7 +50,7 @@
   - 4.9 Prescription Management  
   - 4.10 Billing and Payment System  
 
-- [5. Non-functional Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non-functional-Requirements)  
+- [5. Non-functional Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements)  
   - 5.1 Performance Requirements  
   - 5.2 Safety Requirements  
   - 5.3 Security Requirements  
