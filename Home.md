@@ -39,8 +39,8 @@
   - 3.4 Communications Interfaces  
 
 - [4. System Features](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features)  
-  - 4.1 Appointment & Scheduling System  
-  - 4.2 Patient History / Electronic Health Record (EHR) Management  
+  - [4.1 Appointment & Scheduling System](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features#41-appointment--scheduling-system)  
+  - [4.2 Patient History / Electronic Health Record (EHR) Management](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features#42-patient-history--electronic-health-record-ehr-management)  
   - 4.3 Medication Store  
   - 4.4 Diagnostic Services  
   - 4.5 Ambulance Booking  
