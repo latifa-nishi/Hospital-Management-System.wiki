@@ -51,11 +51,11 @@
   - 4.10 Billing and Payment System  
 
 - [5. Non-functional Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements)  
-  - 5.1 Performance Requirements  
-  - 5.2 Safety Requirements  
-  - 5.3 Security Requirements  
-  - 5.4 Software Quality Attributes  
-  - 5.5 Business Rules  
+  - [5.1 Performance Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#51-performance-requirements)  
+  - [5.2 Safety Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#52-safety-requirements)  
+  - [5.3 Security Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#53-security-requirements)  
+  - [5.4 Software Quality Attributes](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#54-software-quality-attributes)  
+  - [5.5 Business Rules](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non%E2%80%90functional-Requirements#55-business-rules)  
 
 - [6. Other Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements)  
   - 6.1 Database Requirements  
