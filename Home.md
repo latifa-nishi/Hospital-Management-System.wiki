@@ -1,13 +1,83 @@
-# Hospital Management System - Software Requirements Specification (SRS)
+# 🏥 Software Requirements Specification  
+## for **Hospital Management System**
 
-Welcome to the **Hospital Management System** documentation wiki.  
-This wiki contains the detailed Software Requirements Specification (SRS) for the project.
+**Version:** 1.0 (Approved)  
+**Prepared by:**  
+- Mohaiminul Raju — *2252421020*  
+- Shamoyeta Mourin Mouly — *2252421036*  
+- Latifa Nishat Nishi — *2252421062*  
+- Tahsina Tabassum Roza — *2252421084*  
+- Raiyan Sarwar — *2252421096*
+
+**Institution:** Bangladesh University of Professionals  
+**Date:** 7 May, 2025
+
+---
 
 ## 📄 Table of Contents
 
-- [1. Introduction](https://github.com/Hospital-Management-System/wiki/1.-Introduction)
-- [2. Overall Description](https://github.com/Hospital-Management-System/wiki/2.-Overall-Description)
-- [3. External Interface Requirements](https://github.com/Hospital-Management-System/wiki/3.-External-Interface-Requirements)
-- [4. System Features](https://github.com/Hospital-Management-System/wiki/4.-System-Features)
-- [5. Non-functional Requirements](https://github.com/Hospital-Management-System/wiki/5.-Non-functional-Requirements)
-- [6. Other Requirements](https://github.com/Hospital-Management-System/wiki/6.-Other-Requirements)
+- [1. Introduction](https://github.com/latifa-nishi/Hospital-Management-System/wiki/1.-Introduction)
+  - 1.1 Purpose  
+  - 1.2 Document Conventions  
+  - 1.3 Intended Audience and Reading Suggestions  
+  - 1.4 Product Scope  
+  - 1.5 References  
+
+- [2. Overall Description](https://github.com/latifa-nishi/Hospital-Management-System/wiki/2.-Overall-Description)  
+  - 2.1 Product Perspective  
+  - 2.2 Product Functions  
+  - 2.3 User Classes and Characteristics  
+  - 2.4 Operating Environment  
+  - 2.5 Design and Implementation Constraints  
+  - 2.6 User Documentation  
+  - 2.7 Assumptions and Dependencies  
+
+- [3. External Interface Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/3.-External-Interface-Requirements)  
+  - 3.1 User Interfaces   
+  - 3.2 Hardware Interfaces  
+  - 3.3 Software Interfaces  
+  - 3.4 Communications Interfaces  
+
+- [4. System Features](https://github.com/latifa-nishi/Hospital-Management-System/wiki/4.-System-Features)  
+  - 4.1 Appointment & Scheduling System  
+  - 4.2 Patient History / Electronic Health Record (EHR) Management  
+  - 4.3 Medication Store  
+  - 4.4 Diagnostic Services  
+  - 4.5 Ambulance Booking  
+  - 4.6 Role-Based Login  
+  - 4.7 Staff Management  
+  - 4.8 Room Allocation  
+  - 4.9 Prescription Management  
+  - 4.10 Billing and Payment System  
+
+- [5. Non-functional Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/5.-Non-functional-Requirements)  
+  - 5.1 Performance Requirements  
+  - 5.2 Safety Requirements  
+  - 5.3 Security Requirements  
+  - 5.4 Software Quality Attributes  
+  - 5.5 Business Rules  
+
+- [6. Other Requirements](https://github.com/latifa-nishi/Hospital-Management-System/wiki/6.-Other-Requirements)  
+  - 6.1 Database Requirements  
+  - 6.2 Internationalization Requirements  
+  - 6.3 Legal Requirements  
+  - 6.4 Reusability Objectives  
+  - 6.5 Performance Requirements  
+
+- **Appendices:**  
+  - Appendix A: Glossary  
+  - Appendix B: Analysis Models  
+  - Appendix C: To Be Determined List
+
+---
+
+## 📝 Revision History
+
+| **Name** | **Date** | **Reason For Changes** | **Version** |
+|----------|----------|------------------------|-------------|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
