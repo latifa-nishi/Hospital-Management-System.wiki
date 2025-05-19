@@ -7,4 +7,4 @@
 ***
 # DFD
 [
-![Click Here! (1)](https://github.com/user-attachments/assets/a18defd4-b6ae-4546-9a97-94bd36981507)](https://github.com/latifa-nishi/Hospital-Management-System/blob/main/resources/Grp%203_SRS_(20%2C36%2C62%2C84%2C96).pdf)
+![Click Here! (1)](https://github.com/user-attachments/assets/a18defd4-b6ae-4546-9a97-94bd36981507)](https://github.com/latifa-nishi/Hospital-Management-System/blob/main/resources/B_Group3.pdf)
