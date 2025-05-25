@@ -8,3 +8,10 @@
 # DFD
 [
 ![Click Here! (1)](https://github.com/user-attachments/assets/a18defd4-b6ae-4546-9a97-94bd36981507)](https://github.com/latifa-nishi/Hospital-Management-System/blob/main/resources/B_Group3.pdf)
+
+***
+# Use Case Diagram + UI Design
+[
+![Click Here! (1)](https://github.com/user-attachments/assets/a18defd4-b6ae-4546-9a97-94bd36981507)](https://github.com/latifa-nishi/Hospital-Management-System/blob/main/resources/Use%20Case%20Diagram%20%2B%20UI%20Design.pdf)
+
+
